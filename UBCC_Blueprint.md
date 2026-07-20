@@ -944,5 +944,439 @@ Inspired by AgentMate OS's day streak counter. Keeps clients engaged daily.
 
 ---
 
-*UBCC Blueprint v2.0 — Design patterns adapted from AgentMate OS (agentmate-cockpit-demo.netlify.app)*
+## 14. UBCC Positioning — "Income Assets You Own"
+
+> **Core philosophy (adapted from Hermes Cracked):** The AI your clients already use just hands them answers. UBCC is the complete machine that turns it into income assets they own — a booked pipeline, a content channel, a funnel, an automated follow-up system — each one built and run by an AI manager they control. Not rented on someone else's computer. Theirs, for good.
+
+### The Shift UBCC Sells
+
+```
+BEFORE UBCC:
+AI that answers → you ask, it tells you → the work is still yours
+(the nights, the weekends, the hours you don't have)
+
+AFTER UBCC:
+AI that acts → it logs in, builds, posts, follows up, chases leads
+(you set the goal — the machine does the work)
+```
+
+### The UBCC Loop (One Sentence Per Step)
+```
+You set the goal
+  ↓
+AI Manager (UBCC Agent) plans the work
+  ↓
+AI Workers (ChatGPT + Gemini + GHL automations) do the work
+  ↓
+Done — it reports back in UBCC BRAIN tab
+  ↓
+It learns and gets better at your client's business each time
+```
+
+### What Makes UBCC Different from Just Subscribing to AI
+1. **It's complete.** It plans, executes, and remembers — not just answers.
+2. **It gets better at your client's business.** The BRAIN tab logs everything; the Morning Brief learns your client's patterns.
+3. **Your clients own the system.** GHL is their CRM. The prompts are theirs. The data stays in their account. Nothing is locked on your server.
+
+### The Two People Who Buy UBCC
+```
+Person 1 — Building for themselves:
+A med spa, dental office, real estate agent, coach, or contractor who wants 
+their whole business running on one AI-powered screen. They pay you $297-$997/mo
+to set it up, keep it running, and handle the AI so they don't have to.
+
+Person 2 — Getting paid to build for clients:
+You. The operator. You buy UBCC once, set it up for client after client, 
+and collect a monthly retainer on each. The bundle is the whole machine 
+for both: own the income assets you build, or run the system for businesses 
+that pay you to.
+```
+
+---
+
+## 15. Income Asset Models UBCC Can Build for Clients
+
+Adapted from Hermes Cracked's 10 business model framework — applied to UBCC's target market.
+
+| # | Income Asset | What UBCC Automates | Revenue Model |
+|---|-------------|--------------------|-|
+| 1 | **Lead Machine** | GHL pipeline + AI follow-up | Client pays retainer for booked appointments |
+| 2 | **Content Channel** | AI writes + schedules social posts daily | Client pays for social media management |
+| 3 | **Email Funnel** | GHL sequences + ChatGPT copy | Client pays for email marketing retainer |
+| 4 | **AI Chatbot** | NotebookLM-trained 24/7 bot on client's site | Client pays for chatbot setup + monthly |
+| 5 | **Review Engine** | Automated review request sequences in GHL | Client pays for reputation management |
+| 6 | **Referral System** | Automated referral ask + tracking in GHL | Client pays for referral program setup |
+| 7 | **Reactivation Campaign** | AI re-engages cold/lost leads automatically | One-time setup + results-based add-on |
+| 8 | **Content Multiplier** | One piece of content → repurposed across platforms | Client pays for content strategy package |
+| 9 | **Local Ad Engine** | AI writes ad copy + GHL tracks leads | Client pays for ad management |
+| 10 | **Onboarding Automation** | New client welcome sequence → appointments → follow-up | Client pays for full onboarding system |
+
+### The Asset vs. The Subscription Difference
+- A **subscription** = you rent access and it disappears when you stop paying
+- An **income asset** = you build something in GHL + Lovable that generates leads / revenue on its own, owned by your client, managed by you
+- UBCC turns each of the 10 models above into a **recurring retainer** for you (the operator)
+
+---
+
+## 16. Hermes Agent — Optional AI Backbone Integration
+
+The open-source **Hermes agent** (by Nous Research) can replace or augment the ChatGPT-only approach in UBCC's AI Command Center. It is:
+- Free and open source (github.com/NousResearch/hermes)
+- Ranked #1 on OpenRouter for most-used agent (ahead of all others as of mid-2026)
+- Self-hosted on your own machine — $0 in AI fees if run with local models
+- Runs multi-step autonomous missions (plan → execute → report → learn)
+
+### How Hermes Fits Into UBCC
+
+```
+UBCC AI Command Center → CONSOLE tab
+  Current: "Describe a mission for your AI agent..." input → ChatGPT API
+
+  With Hermes: same input → Hermes agent (running locally or on VPS)
+    → Hermes plans steps
+    → Uses its own tool calls (email via GHL, post via Make.com, search via Gemini)
+    → Reports results back to UBCC BRAIN tab journal
+    → Writes a new skill to its memory for next time
+```
+
+### Hermes vs. ChatGPT API for UBCC Console
+
+| Feature | ChatGPT API | Hermes Agent |
+|---------|-------------|-------------|
+| Cost | ~$0.002/1K tokens | Free (open source) |
+| Autonomy | Answers questions | Plans + executes multi-step missions |
+| Memory | None between sessions | Persistent memory + skill vault |
+| Self-improvement | No | Yes — writes new skills after each job |
+| Hosting | OpenAI servers | Your machine or $10/mo VPS |
+| Best for | Studio/writing tasks | Console/mission tasks |
+
+### Recommended UBCC Setup
+- **ChatGPT API** → powers STUDIO tab (email, SMS, social copy generation)
+- **Gemini** → powers MONEY RADAR (research, opportunity scan)
+- **Hermes** → powers CONSOLE tab (autonomous missions, morning brief, board tasks)
+
+### Hermes Quick Setup for UBCC Console
+```
+1. Install Hermes on your machine (follow NousResearch GitHub README)
+2. Or run on a VPS (~$10/mo DigitalOcean or similar)
+3. Connect Hermes to your GHL via webhook (Make.com bridge)
+4. In UBCC Settings → AI Stack → Hermes: add your Hermes endpoint URL
+5. CONSOLE tab now routes missions to Hermes instead of ChatGPT
+6. Hermes reports back to BRAIN tab via webhook → Make.com → UBCC
+```
+
+---
+
+## 17. Agency Revenue Model & Market Data
+
+### What the Market Already Pays (Public Data)
+- **44%** of small businesses spend **$500–$2,000/month** on social media management *(Clutch small-business survey, 2025)*
+- **$500–$5,000/mo** — typical published range for social media management retainers *(Sprout Social, WebFX 2026)*
+- **$500–$5,000+/mo** — published retainer range for AI-automation services specifically *(Arsum, Digital Agency Network 2026)*
+- Standard pricing model in the market: **~$2,000 setup fee + $500/month retainer**
+
+### UBCC Agency Pricing Tiers (What You Charge Clients)
+
+| Tier | What's Included | Price |
+|------|----------------|-------|
+| **Starter** | UBCC setup + GHL + AI follow-up only | $500 setup + $297/mo |
+| **Growth** | Starter + content channel + chatbot + review engine | $1,000 setup + $497/mo |
+| **Command** | Everything + full AI Command Center + weekly brief | $2,000 setup + $797/mo |
+| **Enterprise** | Everything + Hermes agent + custom income asset build | $3,000 setup + $997/mo |
+
+### Your Economics at Scale
+
+| Clients | Monthly Retainer | Monthly Revenue | Your Tool Costs | Monthly Profit |
+|---------|-----------------|-----------------|-----------------|----------------|
+| 1 | $297 | $297 | $200 | $97 |
+| 5 | $297 | $1,485 | $200 | $1,285 |
+| 10 | $497 | $4,970 | $300 | $4,670 |
+| 20 | $497 | $9,940 | $400 | $9,540 |
+| 50 | $797 | $39,850 | $800 | $39,050 |
+
+*(GHL Agency account allows unlimited sub-accounts — one $297/mo GHL plan covers all your clients)*
+
+### The Agency Playbook (Step by Step)
+```
+1. Pick your niche (e.g. med spas only, or dental + chiropractors)
+2. Build ONE perfect UBCC sub-account for that niche
+3. Clone it for every new client (GHL snapshot feature)
+4. Charge setup fee → collect retainer → repeat
+5. As you scale: hire a VA to handle onboarding, you focus on sales
+6. Land your first 3 clients with the outreach below
+```
+
+### First 3 Clients Outreach Script (Cold DM / Email)
+```
+Subject: Quick question about your [business type] leads
+
+Hi [Name],
+
+I noticed your [business type] in [city] — looks great.
+
+Quick question: what happens when a new lead comes in and you're with a client? 
+Do they get a follow-up the same day, or do they sometimes fall through?
+
+I set up an AI system for [business type] owners that follows up with every new 
+lead in under 5 minutes — by text and email — without you lifting a finger. 
+It also tracks all your leads, sends appointment reminders, and even asks happy 
+clients for reviews automatically.
+
+Takes about 48 hours to set up. Happy to show you exactly what it looks like 
+for a [business type] — would a 15-minute call this week work?
+
+[Your name]
+```
+
+---
+
+## 18. UBCC Full Sales Page Copy
+
+*Use this copy for your UBCC landing page (build in Lovable as a separate marketing page, or use for outreach decks, emails, and pitches.)*
+
+---
+
+### HEADLINE OPTIONS
+```
+Option A:
+"The AI Your Clients Already Pay For Just Answers.
+UBCC Is the Machine That Makes It Work."
+
+Option B:
+"One Cockpit. Every Lead. Every Dollar. Every AI Tool.
+Running Your Business While You Sleep."
+
+Option C:
+"Turn the AI You Already Use Into Income Assets You Own.
+One Command Center. One Payment. Yours for Good."
+```
+
+### HERO SUBHEADLINE
+```
+The AI you already pay for — ChatGPT, Gemini, whatever you use — 
+just hands you answers. The follow-up, the posting, the booking, 
+the selling: still you. UBCC is what changes that.
+
+One AI Command Center takes that same AI and turns it into 
+income assets you own — a booked pipeline, a content channel, 
+a review engine, a 24/7 chatbot — built and run for your business, 
+on a system you control.
+
+Not rented on someone else's computer. Yours, for good.
+```
+
+### WHAT YOU'LL OWN (Feature Block)
+```
+🎯 LEAD COMMAND
+Every new lead followed up within 5 minutes — by AI. Hot, warm, cold — 
+sorted automatically. Never lose a lead to silence again.
+
+💰 REVENUE RADAR
+See every dollar across every platform. Know exactly where your 
+next $10,000 is hiding. MRR milestones. Product ladder. Live.
+
+🤖 AI COMMAND CENTER
+Your AI manager — running missions, writing content, briefing you 
+every morning, logging everything it did while you were away.
+
+📋 BOARD & BRAIN
+Every meeting becomes action items. Every task tracked. 
+The AI remembers everything so you don't have to.
+
+🚀 TOOL LAUNCHPAD
+Every AI tool you use — ChatGPT, Gemini, GHL, NotebookLM, Notta — 
+one click away, from one screen. No more ten tabs open at once.
+
+💬 AI CHATBOT
+A 24/7 chatbot trained on your business, answering questions 
+and booking appointments while you sleep.
+```
+
+### THE SHIFT (Visual Block)
+```
+BEFORE UBCC                          AFTER UBCC
+─────────────────────────────────────────────────
+AI that answers                 →    AI that acts
+You ask, it tells you           →    It logs in, builds, posts, follows up
+The work is still yours         →    You set the goal. It does the work.
+Ten tools, ten tabs             →    One cockpit, everything connected
+Leads fall through the cracks   →    Every lead followed up in < 5 minutes
+Still doing it all yourself     →    The machine runs while you sleep
+```
+
+### WHO THIS IS FOR
+```
+Building for yourself?
+A med spa, dental office, real estate agent, coach, or contractor 
+who wants their whole business on one AI-powered screen.
+
+Getting paid to build for clients?
+An operator who sets UBCC up for business after business 
+and collects a monthly retainer on each.
+
+The bundle is the whole machine for both.
+```
+
+### SOCIAL PROOF / MARKET DATA BLOCK
+```
+The market already pays for exactly this:
+
+44% of small businesses spend $500–$2,000/month 
+on social media management alone. (Clutch, 2025)
+
+$500–$5,000/mo — the going rate for AI automation retainers. 
+(Sprout Social, WebFX, Digital Agency Network, 2026)
+
+The standard model: ~$2,000 to set up, $500/month to run.
+UBCC makes that setup take 48 hours instead of 3 months.
+```
+
+### WHAT IT COSTS TO BUILD UBCC
+```
+UBCC Tool Stack (your monthly cost as operator):
+─────────────────────────────────────────────
+Lovable (frontend)         ~$25/mo
+GoHighLevel (CRM + SMS)    $97/mo  ← you resell at $297+/client
+ChatGPT API                ~$20/mo
+Gemini                     Free
+NotebookLM                 Free
+Notta                      $13/mo
+Make.com (automation)      $9/mo
+─────────────────────────────────────────────
+Your total:                ~$164/mo
+What you charge 1 client:  $297–$997/mo
+Break-even:                1 client
+```
+
+### CTA BLOCK
+```
+Get Instant Access
+One payment. Not a subscription.
+30-day money-back guarantee. Yours to keep.
+
+[SILVER — Build Your Business — $297/mo per client]
+[GOLD — Run It for Clients — $997 setup, $497/mo retainer]
+
+Set up in 48 hours. The AI starts working on day one.
+```
+
+### DISCLAIMER (for your sales page)
+```
+Results shown are examples from real business operations and are not 
+typical. Your results depend on your effort, your niche, your market, 
+and your execution. No income is guaranteed. All third-party tools 
+(GoHighLevel, ChatGPT, Gemini, NotebookLM, Notta, Make.com) are 
+independent products with their own pricing and terms. UBCC is not 
+affiliated with or endorsed by any of these platforms.
+```
+
+---
+
+## 19. Hermes Cracked Reference Material
+
+*Source content provided by user for integration into UBCC strategy. Hermes Cracked is a product by Andrew Darius / Marketro LLC. Key concepts adapted for UBCC above.*
+
+### Core Messaging (Original)
+
+> "Own the whole machine that turns the AI you already use into income assets you own — every piece, one payment."
+
+> "The AI you already pay for — ChatGPT, Claude, whatever you use — just hands you answers. The building, the posting, the selling, the follow-up: still you. This is what changes that. One AI manager takes that same AI and turns it into income assets you own — a shop, a channel, a funnel, a product — built and run for you, on a machine you control. Not rented on someone else's computer. Yours, for good."
+
+> "Building for yourself — or getting paid to build for clients? The bundle is the whole machine for both: own the income assets you build, or run the system for businesses that pay you to."
+
+### The Loop (Original)
+```
+You set the goal
+→ the AI Manager plans the work
+→ AI Workers do the work
+→ Done, it reports back
+→ it learns and gets better each time
+```
+
+### Three Things That Make Hermes Different (Original)
+1. **It's complete.** It plans the work, runs its team through it, and remembers everything. You set the goal; it handles the rest.
+2. **It gets better at your business.** Every time it finishes a job, it writes itself a new skill — its own notes on how it pulled it off — so next time it's faster. Better tomorrow than today.
+3. **It's open source.** The code is public. The ranking is public. Nothing to take on faith.
+
+### Three Real Businesses Shown Running on Hermes (Otto)
+1. **Faceless video channel** (MapBreak) — agent writes scripts, makes clips, posts them automatically. No human touch.
+2. **Personal brand** (Andrew Darius channel) — AI clone on camera, human approves before publish.
+3. **Print-on-demand shop** (ChapterStitch on Etsy) — agent designed products, wrote listings, put them live, wired to Printify for fulfillment, creates marketing videos daily.
+
+### Market Data (From Original)
+- 44% of small businesses spend $500–$2,000/mo on social media management (Clutch, 2025)
+- $500–$5,000/mo typical published range for social media retainers (Sprout Social, WebFX, 2026)
+- $500–$5,000+/mo for AI-automation services specifically (Arsum, Digital Agency Network, 2026)
+- Standard model: ~$2,000 setup + $500/month retainer
+
+### Hermes Agent Public Stats (As of Mid-2026)
+- #1 most-used agent on OpenRouter
+- 171,000+ GitHub stars
+- 2× OpenClaw's daily usage
+- Free, open source (Nous Research)
+
+### Hermes Cracked Bundle Tiers (Reference)
+- **Silver** ($297 one-time) — complete system, 10 business models, 100-skill vault, Operator Console, both apps, 6 months Insider, Offline Operator
+- **Gold** ($297 launch price, normally $997) — everything in Silver + Business Builder (6 real builds), Agency License (100 clients), client-acquisition kit, agency playbook + onboarding kit
+
+### Full Original Sales Copy
+*(Preserved below for reference — written by Andrew Darius / Marketro LLC)*
+
+---
+
+**Income assets you own · The whole operation · One payment**
+
+Own the whole machine that turns the AI you already use into income assets you own — every piece, one payment.
+
+The AI you already use just hands you answers. This is the complete machine that turns it into income assets you own — a shop, a funnel, a product, a content channel — each one built and run by one AI manager you own. Every piece of the operation, owned for good. Watch it run three of mine, then take the whole thing.
+
+Building for yourself — or getting paid to build for clients? The bundle is the whole machine for both: own the income assets you build, or run the system for businesses that pay you to.
+
+**Get Instant Access**
+One payment. Not a subscription. · 30-day money-back guarantee. · Yours to keep.
+
+**What you'll own**
+Turn the AI you already use into income assets you own.
+The AI you already pay for — ChatGPT, Claude, whatever you use — just hands you answers. The building, the posting, the selling, the follow-up: still you. This is what changes that. One AI manager takes that same AI and turns it into income assets you own — a shop, a channel, a funnel, a product — built and run for you, on a machine you control. Not rented on someone else's computer. Yours, for good.
+
+And the agent it runs on isn't some startup's locked-down app. It's Hermes — free, open source, and the most-used AI agent in the world.
+
+**See it running**
+Here it is running three of my businesses. Not a demo account. Not a mockup. Three real businesses, run by one AI manager I call Otto — because it stopped feeling like software and started feeling like the best manager I've ever hired. Same loop every time: I set the goal, it does the work.
+
+**1 — A faceless video channel**
+Otto writes the scripts, makes the clips, and posts them — completely on its own. I don't touch it. Every video on the channel is the agent's work, and people are watching.
+MapBreak — live, agent-run end to end: a new short every day, written, made, and posted by Otto.
+
+**2 — My own personal brand**
+Otto writes and produces my short videos — with an AI clone of me on camera. I don't film a single one. The difference with this one: it's my face, my name. So nothing goes public until I've watched it and hit approve myself. Otto does the work; I keep the final say.
+
+**3 — A print-on-demand shop — the whole business in one**
+Otto designed the products, wrote the listings, and put them live on Etsy — wired to Printify, so every order is printed and shipped automatically. No inventory, no packing, no post office. And it doesn't stop at building the store — Otto makes the marketing too. It spins up an AI avatar, dresses it in the shirt, films short, funny videos promoting the design — and posts them straight to the shop's own YouTube channel, every day. Build it, list it, fulfill it, market it, even publish it — one agent, the whole business, hands-off.
+
+**Three things make this manager different from any AI you've used:**
+
+One — it's complete. It plans the work, runs its team through it, and remembers everything. You set the goal; it handles the rest.
+
+Two — it gets better at your business. Most AI is exactly the same a year from now as it is today — it never improves. This one is the opposite. Every time Otto finishes a job, it writes itself a new skill — its own notes on how it pulled it off — so next time it's faster.
+
+Three — it's open source. The code is public. The ranking is public. You can run Hermes free yourself. Nothing to take on faith.
+
+**The math**
+Silver · $297 (one payment, not a subscription, 30-day guarantee)
+Gold · $297 launch (normally $997 — same price as Silver at launch)
+
+**The risk is mine, not yours.**
+30 days, every tier, every dollar. Get in, set up your manager, install the vault, open the Console, load a build. If it's not everything on this page — one email, full refund. No hoops.
+
+**Where you are**
+You've used AI — ChatGPT, Claude, maybe more. And it's great, for answers. You ask, it tells you. But it doesn't do the work. It doesn't log in, build the page, send the email, post the thing, or chase the follow-up. That's all still you. The nights. The weekends. The hours you don't have.
+
+That's the shift. For two years AI just answered. Now it acts — and that changes who does the work.
+
+*Source: Hermes Cracked by Andrew Darius / Marketro LLC. Not affiliated with Nous Research. Full disclaimer and terms: see original sales page.*
+
+---
+
+*UBCC Blueprint v2.0 — Design patterns adapted from AgentMate OS · Income asset framework adapted from Hermes Cracked*
 *Target: Med spas · Dental · Chiro · PT · Real Estate · Insurance · Coaches · Contractors · Gyms*
